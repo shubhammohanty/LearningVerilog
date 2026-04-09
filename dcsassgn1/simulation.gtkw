@@ -1,0 +1,38 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Apr  9 17:11:28 2026
+[*]
+[dumpfile] "/home/shubham/Desktop/CompArchitecture/dcsassgn1/mux.vcd"
+[dumpfile_mtime] "Thu Apr  9 17:00:39 2026"
+[dumpfile_size] 1947
+[savefile] "/home/shubham/Desktop/CompArchitecture/dcsassgn1/simulation.gtkw"
+[timestart] 0
+[size] 1920 1001
+[pos] -1 -1
+*-16.344730 2900 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_four_to_one.
+[sst_width] 278
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@800022
+tb_four_to_one.mux1.i[3:0]
+@28
+(0)tb_four_to_one.mux1.i[3:0]
+(1)tb_four_to_one.mux1.i[3:0]
+(2)tb_four_to_one.mux1.i[3:0]
+(3)tb_four_to_one.mux1.i[3:0]
+@1001200
+-group_end
+@800028
+tb_four_to_one.mux1.s[1:0]
+@28
+(0)tb_four_to_one.mux1.s[1:0]
+(1)tb_four_to_one.mux1.s[1:0]
+@1001200
+-group_end
+@28
+[color] 3
+tb_four_to_one.mux1.y
+[pattern_trace] 1
+[pattern_trace] 0
